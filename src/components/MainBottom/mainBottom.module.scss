@@ -1,0 +1,120 @@
+// DiscoverAndCreateNFTs\src\components\MainBottom\mainBottom.module.scss
+.mainBottom {
+  position: relative;
+  padding-top: 30px;
+  padding-right: 30px;
+  padding-bottom: 30px;
+  padding-left: 65px;
+  margin-bottom: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 30px;
+  background: rgba(20, 20, 22, 1);
+
+  .content {
+    display: flex;
+    flex-direction: column;
+
+    &__title {
+      margin-bottom: 20px;
+      font-family: Poppins;
+      font-weight: 600;
+      font-size: 45px;
+      line-height: 48px;
+      color: rgba(255, 255, 255, 1);
+    }
+
+    &__desc {
+      margin-bottom: 57px;
+      font-family: Poppins;
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 22px;
+      color: rgba(212, 212, 212, 1);
+    }
+
+    &__btn {
+      display: flex;
+      gap: 25px;
+    }
+  }
+
+  &__img {
+    border-radius: 18px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .mainBottom {
+    padding-top: 23px;
+    padding-right: 23px;
+    padding-bottom: 23px;
+    padding-left: 47px;
+
+    .content {
+      &__title {
+        margin-bottom: 15px;
+        font-size: 33px;
+        line-height: 36px;
+      }
+
+      &__desc {
+        margin-bottom: 42px;
+        font-size: 15px;
+        line-height: 16.5px;
+      }
+
+      &__btn {
+        gap: 18px;
+      }
+    }
+
+    &__img {
+      width: 263px;
+      height: 187px;
+      border-radius: 12px;
+    }
+  }
+}
+
+@media (max-width: 712px) {
+  .mainBottom {
+    padding-top: 22px;
+    padding-right: 30px;
+    padding-bottom: 75px;
+    padding-left: 30px;
+    border-radius: 15px;
+
+    .content {
+      &__title {
+        text-align: center;
+        margin-bottom: 9px;
+        font-size: 24px;
+        line-height: 24px;
+      }
+
+      &__desc {
+        text-align: center;
+        margin-bottom: 22px;
+        font-size: 10px;
+        line-height: 130%;
+      }
+
+      &__btn {
+        margin: 0 auto;
+        gap: 14px;
+      }
+    }
+
+    &__img {
+      position: absolute;
+      left: 50%;
+      bottom: -87px;
+      transform: translateX(-50%);
+      width: 250px;
+      height: 130px;
+      border-radius: 9px;
+    }
+  }
+}

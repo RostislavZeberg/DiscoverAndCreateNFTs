@@ -1,0 +1,30 @@
+// DiscoverAndCreateNFTs\src\components\MainGSAP\mainGSAP.module.scss
+.mainGSAP {
+  padding-top: 76px;
+  padding-left: 97px;
+  margin: 0 auto;
+  max-width: 1440px;
+  width: 100%;
+  margin-bottom: 170px;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 1425px) {
+  .mainGSAP {
+    padding-top: 30px;
+    padding-left: 67px;
+    max-width: 1240px;
+    margin-bottom: 114px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .mainGSAP {
+    padding-top: 30px;
+    padding-left: 30px;
+    flex-direction: column;
+    max-width: 375px;
+    margin-bottom: 114px;
+  }
+}

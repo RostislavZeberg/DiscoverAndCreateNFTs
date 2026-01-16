@@ -1,0 +1,254 @@
+// DiscoverAndCreateNFTs\src\components\Slider\slider.module.scss
+.sliderContainer {
+  position: relative;
+  background: rgba(241, 241, 241, 1);
+  padding-top: 50px;
+  margin-bottom: 120px;
+
+  .sliderTitle {
+    text-align: center;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 36px;
+    color: rgba(197, 197, 197, 1);
+  }
+
+  .swiper {
+    padding: 70px 0 205px;
+    width: 100%;
+
+    .swiperSlide {
+      height: auto;
+      width: fit-content !important;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      .swiper-slide {
+        width: fit-content !important;
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+        border-radius: 24px;
+        background-color: #fff;
+        box-shadow: 38px 12px 60px 0px rgba(199, 199, 199, 0.6);
+        max-width: 250px;
+
+        .imageContainer {
+          position: relative;
+
+          .cardImage {
+            aspect-ratio: 1/1;
+            width: 253px;
+            border-radius: 24px;
+          }
+
+          .timer {
+            position: absolute;
+            top: 15px;
+            right: 11px;
+            border-radius: 10px;
+            padding-top: 10px;
+            padding-right: 14px;
+            padding-bottom: 10px;
+            padding-left: 14px;
+            background: rgba(28, 29, 32, 0.35);
+            font-family: Poppins;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 100%;
+            color: rgba(255, 255, 255, 1);
+          }
+        }
+
+        .content {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+
+          .name {
+            font-family: Poppins;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 24px;
+            color: rgba(20, 20, 22, 1);
+
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+
+          .contentBlock {
+            display: flex;
+            justify-content: space-between;
+
+            .contentInfo {
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+
+              .contentLabel {
+                font-family: Poppins;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 100%;
+                color: rgba(148, 163, 184, 1);
+
+              }
+
+              .contentAmount {
+                display: flex;
+                gap: 4px;
+
+                .amount {
+                  font-family: Poppins;
+                  font-weight: 500;
+                  font-size: 16.47px;
+                  line-height: 150%;
+                  color: rgba(20, 20, 22, 1);
+                }
+              }
+
+            }
+
+          }
+        }
+      }
+    }
+  }
+
+  .navigation {
+    position: absolute;
+    left: 50%;
+    bottom: 60px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 165px;
+    height: 65px;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 20px 28px;
+    border-radius: 18px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+
+    button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.3s ease;
+
+      &:hover:not(:disabled) {
+        opacity: 0.3;
+      }
+    }
+
+    .line {
+      width: 1px;
+      height: 24px;
+      background-color: #E8ECEF;
+    }
+
+    .prevBtn,
+    .nextBtn {
+      svg {
+        width: 14px;
+        height: 9px;
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .sliderContainer {
+    margin-bottom: 90px;
+
+    .swiper {
+      padding: 50px 0 148px;
+
+      .swiperSlide {
+        .card {
+          gap: 14px;
+          padding: 10px;
+          max-width: 190px;
+          border-radius: 18px;
+
+          .imageContainer {
+            .cardImage {
+              width: 190px;
+              border-radius: 18px;
+            }
+
+            .timer {
+              top: 10px;
+              right: 10px;
+              padding: 7px 10px;
+              font-size: 10.5px;
+            }
+          }
+
+          .content {
+            gap: 14px;
+
+            .name {
+              font-size: 16px;
+              line-height: 18px;
+            }
+
+            .contentBlock {
+              .contentInfo {
+                .contentLabel {
+                  font-size: 11px;
+                }
+
+                .contentAmount {
+                  .icon {
+                    width: 8.33px;
+                    height: 13.67px;
+                  }
+
+                  .amount {
+                    font-size: 12px;
+                    line-height: 14px;
+                  }
+                }
+
+              }
+
+            }
+          }
+        }
+      }
+    }
+
+    .navigation {
+      padding: 15px 21px;
+      width: 124px;
+      height: 48px;
+
+      .prevBtn,
+      .nextBtn {
+        svg {
+          width: 10.5px;
+          height: 6.75px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .sliderContainer {
+    margin-bottom: 70px;
+  }
+}

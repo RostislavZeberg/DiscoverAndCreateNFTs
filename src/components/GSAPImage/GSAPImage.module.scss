@@ -1,0 +1,113 @@
+// DiscoverAndCreateNFTs\src\components\GSAPImage\GSAPImage.module.scss
+.GSAPImage {
+  position: relative;
+  flex-grow: 1;
+  width: 901px;
+  height: 541px;
+
+  perspective: 1000px;
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+  overflow: hidden;
+
+  &__arrow,
+  &__image1,
+  &__image2,
+  &__points {
+    position: absolute;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+  }
+
+  &__arrow {
+    top: 55px;
+    right: 188px;
+  }
+
+  &__image1 {
+    top: 2px;
+    left: 105px;
+  }
+
+  &__image2 {
+    right: -13px;
+    bottom: 4px;
+    border-radius: 21px;
+    z-index: 2;
+  }
+
+  &__points {
+    right: 0;
+    top: 0;
+  }
+}
+
+@media (max-width: 1425px) {
+  .GSAPImage {
+    width: 555px;
+    height: 390px;
+
+    &__arrow {
+      width: 95px;
+      height: 108px;
+      top: 24px;
+      right: 128px;
+    }
+
+    &__image1 {
+      width: 280px;
+      height: 280px;
+      top: 1px;
+      left: 76px;
+    }
+
+    &__image2 {
+      width: 230px;
+      height: 230px;
+      right: -20px;
+      bottom: 29px;
+    }
+
+    &__points {
+      width: 95px;
+      height: 284px;
+      right: -10px;
+      top: -13px;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .GSAPImage {
+    width: 345px;
+    height: 290px;
+
+    &__arrow {
+      width: 59px;
+      height: 57px;
+      right: 70px;
+      top: 35px;
+    }
+
+    &__image1 {
+      width: 210px;
+      height: 210px;
+      top: 13px;
+      left: 0px;
+    }
+
+    &__image2 {
+      width: 170px;
+      height: 170px;
+      right: -60px;
+      bottom: 29px;
+    }
+
+    &__points {
+      width: 93px;
+      height: 213px;
+      right: -29px;
+      top: -13px;
+    }
+  }
+}
